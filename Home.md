@@ -8,17 +8,25 @@ This program answers the question: Which sequences in file A are similar to the 
     
 ## Output
 
-Sam or tabular with columns:
+**sam** format or tabular with columns:
 
-1. Sequence name from the A file
-2. Sequence name from the B file
-3. Strand: + if sequence B is matched as is; - if B is rev comp'd)
-4. Edit distance
-5. Length sequence A
-6. Length sequence B
-7. Sequence A, if matched as rev. comp. it is rev comp'd here.
-8. Sequence B
-    
+1. Sequence A
+2. Sequence B
+3. Strand: + if sequence B is matched as is; - if B is rev comp'd) 
+4. LD Levenshtein distance
+5. HD Hamming distance
+6. JWD Jaro-Winkler diastance
+7. Length of sequence A
+8. Length of sequence B
+9. Position of the match
+10. NM Edit distance
+11. Alignment score
+12. No. of bases identical
+13. No. of bases similar
+14. Percentage identity
+15. Alignment length
+16. alnA length of alignemnt A
+17  alnB length of alignemnt B
 ## Example 
 
     java -jar SequenceMatcher.jar match -a seqA.fa -b seqB.fa
