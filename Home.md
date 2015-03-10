@@ -4,7 +4,7 @@
     usage: SequenceMatcher [-h] [--version] {match,convert} ...
     
 ##  Description
-This program answers the question: Which sequences in file a are similar to the sequences in file b. Optionally it performs global or local alignment.
+This program answers the question: Which sequences in file A are similar to the sequences in file B. Optionally it performs global or local alignment.
     
 ## Output
 
