@@ -49,25 +49,33 @@ Todo: Support alternative scoring matrices.
 # Help for "match" subprogram
 
     java -jar SequenceMatcher.jar match -h
-    usage: SequenceMatcher match [-h] -a A -b B [-m {LD,HD}] [-nm NM] [-norc] [-aln {none,global,local}] [-noLD] [-noJWD] [-of {tab,sam}]
+    usage: SequenceMatcher match [-h] -a A -b B [-m {LD,HD}] [-nm NM] [-norc]
+           [-aln {none,global,local}] [-noLD] [-noJWD] [-of {tab,sam}]
     
     Main program to perform matching and alignment.
     
     optional arguments:
       -h, --help             show this help message and exit
-      -a A, --a A            Fasta file 'A'; can be gzip'd. Use '-' to read from stdin. In SAM format this is 'Reference'
-      -b B, --b B            Fasta file 'B'; can be gzip'd. Use '-' to read from stdin. In SAM format these are 'Reads'
+      -a A, --a A            Fasta file 'A'; can be gzip'd. Use '-' to read from
+                             stdin. In SAM format this is 'Reference'
+      -b B, --b B            Fasta file 'B'; can be gzip'd. Use '-' to read from
+                             stdin. In SAM format these are 'Reads'
       -m {LD,HD}, --method {LD,HD}
-                             Method to determine the threshold edit distance: LD (Levenshtein, default) or HD (Hamming)
+                             Method to determine the threshold edit distance: LD
+                             (Levenshtein, default) or HD (Hamming)
                              Hamming is much faster.
-      -nm NM, --nm NM        Maximum edit distance to output a match. If -1 (default) all sequence pairs are returned.
-      -norc, --norc          Do not reverse complement the sequences in file A. I.e. only match sequences as they are.
+      -nm NM, --nm NM        Maximum edit distance to output a match. If -1
+                             (default) all sequence pairs are returned.
+      -norc, --norc          Do not reverse complement the sequences in file A.
+                             I.e. only match sequences as they are.
       -aln {none,global,local}, --aln {none,global,local}
-                             Method to align sequences. Choose none to skip alignment. Default: global
+                             Method to align sequences. Choose none to skip
+                             alignment. Default: global
       -noLD, --noLD          Do not compute Levenshtein distance (faster).
       -noJWD, --noJWD        Do not compute Jaro-Winkler distance (faster).
       -of {tab,sam}, --outfmt {tab,sam}
-                             Output format. 'tab': Tab delim (see above); 'sam' SAM format
+                             Output format. 'tab': Tab delim (see above); 'sam'
+                             SAM format
 
 # Help for "convert" subprogram
 
