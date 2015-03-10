@@ -25,8 +25,9 @@ This program answers the question: Which sequences in file A are similar to the 
 13. No. of bases similar
 14. Percentage identity
 15. Alignment length
-16. alnA length of alignemnt A
-17  alnB length of alignemnt B
+16. alnA length of alignment A
+17  alnB length of alignment B
+
 ## Example 
 
     java -jar SequenceMatcher.jar match -a seqA.fa -b seqB.fa
