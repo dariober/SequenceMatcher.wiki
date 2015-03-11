@@ -10,25 +10,25 @@ By default, each sequence in file A is _matched_ to each sequence in B and a num
     
 ## Output
 
-**sam** format or tabular with columns:
+**sam** format or tabular with header and columns:
 
-1. Sequence A
-2. Sequence B
-3. Strand: + if sequence B is matched as is; - if B is rev comp'd) 
-4. LD Levenshtein distance
-5. HD Hamming distance
-6. JWD Jaro-Winkler diastance
-7. Length of sequence A
-8. Length of sequence B
-9. Position of the match
-10. NM Edit distance
-11. Alignment score
-12. No. of bases identical
-13. No. of bases similar
-14. Percentage identity
-15. Alignment length
-16. alnA length of alignment A
-17.  alnB length of alignment B
+1. `seq_A` Sequence A
+2. `seq_B` Sequence B
+3. `strand` Strand: + if sequence B is matched as is; - if B is rev comp'd) 
+4. `LD` Levenshtein distance
+5. `HD` Hamming distance
+6. `JWD` Jaro-Winkler diastance
+7. `len_A` Length of sequence A
+8. `len_B` Length of sequence B
+9. `pos` Position of the match
+10. `NM` Edit distance from local or global alignment
+11. `aln_score` Alignment score
+12. `n_ident` No. of bases identical
+13. `n_sim` No. of bases similar
+14. `pct_ident` Percentage identity
+15. `len_aln` Alignment length
+16. `alnA` Length of alignment A
+17. `alnB` Length of alignment B
 
 
 ## Example 
