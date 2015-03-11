@@ -4,7 +4,7 @@
     usage: SequenceMatcher [-h] [--version] {match,convert} ...
     
 ##  Description
-This program answers the question: _How similar is each sequences in file A to each sequences in file B_. Optionally it performs global or local alignment.
+`SequenceMatcher` answers the question: _How similar is each sequences in file A to each sequence in file B_. Optionally it performs global or local alignment.
 
 By default, each sequence in file A is _matched_ to each sequence in B and a number of distance metrics are returned along with the best global alignment. This means that the number of records in output is exactly _# sequences in A_ X _# sequences in B_, regardless of how different the sequences are. Also, if a sequence in A matches a sequence in B equally well at multiple locations only one record is returned. 
     
