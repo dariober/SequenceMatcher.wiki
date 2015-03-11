@@ -30,6 +30,7 @@ By default, each sequence in file A is _matched_ to each sequence in B and a num
 16. `alnA` Length of alignment A
 17. `alnB` Length of alignment B
 
+Metrics from `pos` onwards are available only when alignment is performed.
 
 ## Example 
 
