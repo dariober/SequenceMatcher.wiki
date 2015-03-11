@@ -12,15 +12,15 @@ By default, each sequence in file A is _matched_ to each sequence in B and a num
 
 **sam** format or tabular with header and columns:
 
-1. `seq_A` Sequence A
-2. `seq_B` Sequence B
+1. `seq_A` Name of sequence A (_reference_ in SAM parlance)
+2. `seq_B` Name of sequence B (_read_ in SAM parlance)
 3. `strand` Strand: + if sequence B is matched as is; - if B is rev comp'd) 
 4. `LD` Levenshtein distance
 5. `HD` Hamming distance
 6. `JWD` Jaro-Winkler diastance
 7. `len_A` Length of sequence A
 8. `len_B` Length of sequence B
-9. `pos` Position of the match
+9. `pos` Position of the match as leftmost position of sequence B on A.
 10. `NM` Edit distance from local or global alignment
 11. `aln_score` Alignment score
 12. `n_ident` No. of bases identical
