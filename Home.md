@@ -46,8 +46,18 @@ LD, HD, JWD, len_A, and len_B are computed on the raw input sequences NOT on the
 so they are independent on the alignment method chosen.
     
 Todo: Option to customize RG tag
+
 Todo: Read fastq files and output quality scores, although scores are not used.
+
 Todo: Support alternative scoring matrices.
+
+Todo: If `-b` file is `null`, match the `a` file against itself. Match only distinct pairs of sequences. _I.e._ `seq_n` vs `seq_m` but skip `seq_m` vs `seq_n`. Also exclude matching a sequence against itself on the same strand. This is the python code to generate pairs of elements from a list:
+
+    lst= ['a', 'b', 'c', 'd', 'e']
+    pairs= []
+    for i in range(len(lst)-1):
+        for j in range(i, (len(lst))):
+            pairs.append((lst[i], lst[j]))
 
 # Help for "match" subprogram
 
