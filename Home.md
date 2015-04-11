@@ -6,7 +6,7 @@
 ##  Description
 `SequenceMatcher` answers the question: _How similar is each sequences in file A to each sequence in file B_. Optionally it performs global or local alignment.
 
-By default, each sequence in file A is _matched_ to each sequence in B and a number of distance metrics are returned along with the best global alignment. This means that the number of records in output is exactly _# sequences in A_ X _# sequences in B_ X 2, regardless of how different the sequences are (x2 because by default both forward and reverse complement are matched). Also, if a sequence in A matches a sequence in B equally well at multiple locations only one record is returned. 
+By default, each sequence in file A is _matched_ to each sequence in B and a number of distance metrics are returned along with the best global alignment. If the B file is null, A will be matched against itself, _i.e._ all the unique pairwise combinations of sequences will be matched. Also, if a sequence in A matches a sequence in B equally well at multiple locations only one record is returned. 
     
 ## Output
 
@@ -50,14 +50,6 @@ Todo: Option to customize RG tag
 Todo: Read fastq files and output quality scores, although scores are not used.
 
 Todo: Support alternative scoring matrices.
-
-Todo: If `-b` file is `null`, match the `a` file against itself. Match only distinct pairs of sequences. _I.e._ `seq_n` vs `seq_m` but skip `seq_m` vs `seq_n`. Also exclude matching a sequence against itself on the same strand. This is the python code to generate pairs of elements from a list:
-
-    lst= ['a', 'b', 'c', 'd', 'e']
-    pairs= []
-    for i in range(len(lst)-1):
-        for j in range(i, (len(lst))):
-            pairs.append((lst[i], lst[j]))
 
 # Help for "match" subprogram
 
